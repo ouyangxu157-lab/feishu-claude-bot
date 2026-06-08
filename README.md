@@ -145,7 +145,7 @@ uvicorn src.main:app --reload --host 0.0.0.0 --port 8000
 Claude: 你好！我是 Claude，一个由 Anthropic 开发的 AI 助手...
 
 用户: 我刚才问了你什么？
-Claude: 你刚才问我"介绍一下你自己"。我记住我们的对话上下文。
+Claude: 你刚才问我"介绍一下你自己"。我记得我们的对话上下文。
 
 用户: /清空
 Claude: ✅ 会话已清空。新的对话即将开始。
